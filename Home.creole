@@ -1,6 +1,14 @@
 **Welcome to the haskellbeginner wiki!**
 
-***
+
+
+----
+
+
 Here there are some beginner haskell projects made by me. Fell free to fork.
 
-***
+
+
+----
+
+
