@@ -11,4 +11,7 @@ Here there are some beginner haskell projects made by me. Fell free to fork.
 
 ----
 
-
+Some relevant links:
+* tryhaskell.org
+* Haskell programming for kids by M. Chakravarty: [Let's program](https://github.com/mchakravarty/lets-program)
+* [Haskell programming for kids by C. Smith](https://cdsmith.wordpress.com/2011/08/16/haskell-for-kids-week-1/)
